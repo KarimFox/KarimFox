@@ -2,8 +2,6 @@
 
 ## 🦊 A Fresh Software Engineer Exploring the Code Wilds  ##
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=KarimFox&label=Profile views&color=0e75b6&style=flat" alt="KarimFox" /> </p>
-
 ---
 
 ### 🚀 What I'm Up To (The Fox Den)
